@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800,900&display=swap');
+*
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body
+{
+  background: #fff;
+  width: 100%;
+}
+.card{
+  float: center;
+  text-align: center;
+  border: 0px solid;
+  background: white;
+  margin: 15px;
+}
+.card:hover{
+  background-color: rgb(25,25,112);
+  color: white;
+  cursor: pointer;
+  transform: scale(1.08);
+  transition: all 1s ease;
+}
+.head-title{
+  position: fixed;
+  color: whitesmoke;
+  background: rgb(0,0,0);
+  height: 100px;
+}
+.wrap{
+  background-color: #0a2351;
+}
+@media screen and (max-width: 600px) {
+  div.overlay {
+    display: none;
+  }
+}
+@media screen and (min-width: 590px) {
+  div.layover {
+    display: none;
+  }
+}
+@media screen and (max-width: 600px) {
+  div.layover {
+    display: block;
+  }
+}
